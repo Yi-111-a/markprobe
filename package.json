@@ -1,0 +1,46 @@
+{
+  "name": "markprobe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The open-source AI watermark and content provenance inspector.",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "bin": {
+    "markprobe": "packages/cli/bin/markprobe.mjs"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "pnpm --filter @markprobe/web dev",
+    "dev:api": "pnpm --filter @markprobe/api dev",
+    "start": "node --experimental-strip-types apps/portable/server.ts",
+    "preview": "node dist/apps/portable/server.js",
+    "build": "node scripts/build-portable.mjs",
+    "build:portable": "node scripts/build-portable.mjs",
+    "cli": "node --experimental-strip-types packages/cli/src/index.ts",
+    "doctor": "node --experimental-strip-types packages/cli/src/index.ts doctor",
+    "fixtures": "node --experimental-strip-types scripts/generate-fixtures.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "test:python": "python3 scripts/run_python_tests.py",
+    "demo:record": "python3 scripts/record_demo.py",
+    "social": "python3 scripts/generate_social_assets.py",
+    "sbom": "python3 scripts/generate_sbom.py",
+    "package:release": "python3 scripts/package_release.py",
+    "package:zip": "python3 scripts/package_release.py",
+    "verify": "npm run fixtures && npm test && npm run test:python && npm run build:portable"
+  },
+  "optionalDependencies": {
+    "@contentauth/c2pa-node": "0.8.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "turbo": "^2.5.6",
+    "typescript": "^5.9.0"
+  }
+}

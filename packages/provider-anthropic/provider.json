@@ -1,0 +1,10 @@
+{
+  "id": "anthropic.claude.text-watermark",
+  "provider": "Anthropic",
+  "method": "keyed-text-watermark",
+  "generationStatus": "active_for_supported_models",
+  "detectorStatus": "official_api_pending",
+  "adapterStatus": "ready",
+  "lastVerified": "2026-08-18",
+  "officialSource": "https://www.anthropic.com/news/claude-text-watermark"
+}

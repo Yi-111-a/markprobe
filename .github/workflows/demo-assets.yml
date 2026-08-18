@@ -1,0 +1,22 @@
+name: Refresh demo assets
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update && sudo apt-get install -y chromium-browser fonts-dejavu-core
+      - run: pip install pillow playwright
+      - run: npm install --ignore-scripts --omit=optional
+      - run: npm run demo:record
+      - run: npm run social
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "docs: refresh product demo assets"

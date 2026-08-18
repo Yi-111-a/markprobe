@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+<rect width="900" height="180" fill="none"/>
+<g transform="translate(18 20)" fill="none" stroke-linecap="round">
+  <circle cx="64" cy="64" r="52" stroke="#7cffb2" stroke-width="8"/>
+  <path d="M101 101 L136 136" stroke="#7cffb2" stroke-width="12"/>
+  <path d="M46 82 V62 M64 82 V42 M82 82 V54" stroke="#6ea8fe" stroke-width="7"/>
+</g>
+<text x="178" y="112" fill="#e8edf3" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="78" letter-spacing="4">MARKPROBE</text>
+</svg>

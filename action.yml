@@ -1,0 +1,49 @@
+name: MarkProbe provenance scan
+description: Scan repository assets for invalid provenance and supporting AI-origin signals.
+author: MarkProbe contributors
+branding:
+  icon: search
+  color: green
+inputs:
+  path:
+    description: File or directory to scan
+    required: false
+    default: public
+  recursive:
+    description: Scan directories recursively
+    required: false
+    default: "true"
+  report:
+    description: SARIF report destination
+    required: false
+    default: markprobe.sarif
+  fail-on:
+    description: Comma-separated policies
+    required: false
+    default: invalid-provenance
+  offline:
+    description: Disable network detector calls
+    required: false
+    default: "true"
+outputs:
+  report:
+    description: Absolute SARIF report path
+    value: ${{ steps.scan.outputs.report }}
+  scanned-files:
+    description: Number of files scanned
+    value: ${{ steps.scan.outputs.scanned-files }}
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: "22"
+    - id: scan
+      shell: bash
+      env:
+        INPUT_PATH: ${{ inputs.path }}
+        INPUT_RECURSIVE: ${{ inputs.recursive }}
+        INPUT_REPORT: ${{ inputs.report }}
+        INPUT_FAIL_ON: ${{ inputs.fail-on }}
+        INPUT_OFFLINE: ${{ inputs.offline }}
+      run: node --no-warnings --experimental-strip-types "$GITHUB_ACTION_PATH/packages/github-action/src/index.ts"

@@ -1,0 +1,32 @@
+[project]
+name = "markprobe-synthid"
+version = "1.0.0"
+description = "Optional known-key SynthID Text service for MarkProbe"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+dependencies = [
+  "fastapi>=0.116,<1",
+  "pydantic>=2.11,<3",
+  "uvicorn[standard]>=0.35,<1"
+]
+
+[project.optional-dependencies]
+synthid = [
+  "torch>=2.6",
+  "transformers>=4.57.1,<6",
+  "accelerate>=1.7"
+]
+test = ["pytest>=8.4", "httpx>=0.28"]
+
+[project.scripts]
+markprobe-synthid = "markprobe_synthid.api:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/markprobe_synthid"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

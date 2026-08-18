@@ -1,0 +1,17 @@
+node_modules/
+.next/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+__pycache__/
+.pytest_cache/
+.venv/
+services/synthid/.cache/
+reports/
+.tmp/
+release/
+assets/demo/*.webm
+assets/demo/frames/

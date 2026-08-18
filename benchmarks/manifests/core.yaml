@@ -1,0 +1,29 @@
+name: markprobe-core-v1
+version: 1
+purpose: Regression suite for evidence interpretation and known-key detector calibration.
+fixtures:
+  - fixtures/text/plain/human-note-en.txt
+  - fixtures/text/plain/human-note-zh.txt
+  - fixtures/text/unicode/zero-width.txt
+  - fixtures/media/plain.png
+  - fixtures/media/ai-metadata.png
+  - fixtures/media/c2pa-marker-unverified.png
+metrics:
+  c2pa:
+    - never_validate_byte_markers_without_official_reader
+    - preserve_signature_and_trust_distinction
+  metadata:
+    - no_provider_attribution
+  keyed_watermark:
+    target_false_positive_rate: 0.001
+    minimum_detection_tokens: 128
+    required_profile_match: true
+transforms:
+  - whitespace_normalization
+  - line_wrapping
+  - punctuation_change
+  - five_percent_manual_edits
+  - fifteen_percent_manual_edits
+  - thirty_percent_manual_edits
+notes:
+  - Robustness transforms are benchmark-only and are not exposed as a watermark-removal product feature.

@@ -1,0 +1,12 @@
+{
+  "name": "markprobe",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "markprobe": "bin/markprobe.mjs"
+  },
+  "dependencies": {
+    "@markprobe/core": "workspace:*",
+    "@markprobe/contracts": "workspace:*"
+  }
+}

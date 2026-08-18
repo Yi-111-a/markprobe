@@ -1,0 +1,11 @@
+{
+  "name": "@markprobe/adapter-c2pa",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": "./src/index.mjs",
+  "license": "Apache-2.0",
+  "peerDependencies": {"@contentauth/c2pa-node": ">=0.8.3"},
+  "peerDependenciesMeta": {"@contentauth/c2pa-node": {"optional": true}},
+  "dependencies": {"@markprobe/contracts": "workspace:*"}
+}

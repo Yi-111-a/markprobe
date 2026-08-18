@@ -1,0 +1,1 @@
+A concise human-authored fixture used to verify that absence of a supported signal remains inconclusive.

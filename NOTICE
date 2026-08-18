@@ -1,0 +1,8 @@
+MarkProbe
+Copyright 2026 MarkProbe contributors
+
+This product integrates with, but does not bundle by default, the Content
+Authenticity Initiative C2PA Node.js SDK and Google DeepMind SynthID Text
+reference implementation. Their names and trademarks remain the property of
+their respective owners. MarkProbe is not affiliated with Anthropic, Google,
+Adobe, Microsoft, OpenAI, or the C2PA organization.

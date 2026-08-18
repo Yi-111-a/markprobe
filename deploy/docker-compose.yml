@@ -1,0 +1,43 @@
+services:
+  markprobe:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.portable
+    ports:
+      - "3210:3210"
+    environment:
+      MARKPROBE_HOST: 0.0.0.0
+      MARKPROBE_PORT: 3210
+      MARKPROBE_SYNTHID_URL: http://synthid:8127
+    read_only: true
+    tmpfs:
+      - /tmp:size=128m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    depends_on:
+      synthid:
+        condition: service_healthy
+
+  synthid:
+    build:
+      context: ../services/synthid
+      dockerfile: Dockerfile
+    environment:
+      MARKPROBE_SYNTHID_HOST: 0.0.0.0
+      MARKPROBE_SYNTHID_PORT: 8127
+    ports:
+      - "8127:8127"
+    volumes:
+      - model-cache:/root/.cache/huggingface
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8127/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  model-cache:

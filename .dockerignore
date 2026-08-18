@@ -1,0 +1,10 @@
+.git
+node_modules
+.next
+dist
+.venv
+__pycache__
+.pytest_cache
+*.zip
+reports/*
+!reports/.gitkeep

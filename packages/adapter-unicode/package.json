@@ -1,0 +1,9 @@
+{
+  "name": "@markprobe/adapter-unicode",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": "./src/index.mjs",
+  "license": "Apache-2.0",
+  "dependencies": {"@markprobe/contracts": "workspace:*"}
+}

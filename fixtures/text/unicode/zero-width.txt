@@ -1,0 +1,1 @@
+MarkProbe inspects e​vidence without treating hidden characters as an AI watermark.

@@ -1,0 +1,7 @@
+#!/usr/bin/env sh
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ -f "$ROOT/dist/packages/cli/src/index.js" ]; then
+  exec node "$ROOT/dist/packages/cli/src/index.js" "$@"
+fi
+exec node --no-warnings --experimental-strip-types "$ROOT/packages/cli/src/index.ts" "$@"

@@ -1,0 +1,16 @@
+{
+  "name": "@markprobe/core",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./report": "./src/report.ts",
+    "./providers": "./src/providers.ts"
+  },
+  "peerDependencies": {
+    "@contentauth/c2pa-node": ">=0.8.3"
+  },
+  "peerDependenciesMeta": {
+    "@contentauth/c2pa-node": { "optional": true }
+  }
+}

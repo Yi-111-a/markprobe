@@ -1,0 +1,17 @@
+name: Provider adapter request
+description: Propose a documented public watermark or provenance verifier.
+title: "[provider] "
+labels: [provider]
+body:
+  - type: input
+    id: provider
+    attributes: { label: Provider or standard }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: Official public documentation }
+    validations: { required: true }
+  - type: textarea
+    id: verifier
+    attributes: { label: Public verification interface and limitations }
+    validations: { required: true }

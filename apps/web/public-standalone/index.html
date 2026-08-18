@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MarkProbe — open-source AI watermark and content provenance inspector">
+  <title>MarkProbe — Inspect the evidence</title>
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#top"><img src="/logo.svg" alt=""><span>MARKPROBE</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#scanner">Scanner</a><a href="#observatory">Providers</a><a href="#about">Evidence model</a>
+      <a class="github" href="https://github.com/markprobe/markprobe" rel="noreferrer">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> OPEN-SOURCE PROVENANCE INSPECTOR</div>
+      <h1>IS IT AI?<br><span>DON’T GUESS.</span><br>INSPECT THE EVIDENCE.</h1>
+      <p class="hero-copy">Scan C2PA Content Credentials, keyed text-watermark adapters, metadata and invisible Unicode signals—without pretending that one probability score proves authorship.</p>
+      <div class="hero-badges"><span>C2PA</span><span>SYNTHID LAB</span><span>CLAUDE ADAPTER</span><span>CLI</span><span>CI</span></div>
+    </section>
+
+    <section id="scanner" class="scanner-shell">
+      <div class="scanner-head">
+        <div><span class="kicker">01 / SCAN</span><h2>Evidence scanner</h2></div>
+        <div id="serviceState" class="service-state"><span></span> CONNECTING</div>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="text" role="tab">PASTE TEXT</button>
+        <button class="tab" data-tab="file" role="tab">DROP FILE</button>
+        <button class="tab" data-tab="demo" role="tab">RUN SAFE DEMO</button>
+      </div>
+
+      <div class="tab-panel active" id="panel-text">
+        <label class="sr-only" for="textInput">Text to inspect</label>
+        <textarea id="textInput" placeholder="Paste text here. MarkProbe checks supporting Unicode signals and calls only configured provider-authorized watermark detectors…"></textarea>
+        <div class="input-meta"><span id="charCount">0 characters</span><span>Raw text is not retained by the standalone server.</span></div>
+        <button id="scanTextButton" class="primary">SCAN TEXT <span>→</span></button>
+      </div>
+
+      <div class="tab-panel" id="panel-file">
+        <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Select a file">
+          <input id="fileInput" type="file" hidden>
+          <div class="drop-icon">⌁</div>
+          <strong>DROP A FILE HERE</strong>
+          <span>or click to browse</span>
+          <small>Images, PDF, audio, video and text · local limit 100 MB</small>
+        </div>
+        <div id="selectedFile" class="selected-file hidden"></div>
+        <button id="scanFileButton" class="primary" disabled>SCAN FILE <span>→</span></button>
+      </div>
+
+      <div class="tab-panel" id="panel-demo">
+        <div class="demo-card">
+          <div class="demo-mark">DEMO</div>
+          <div><strong>Transparent Unicode test</strong><p>Runs a bundled text fixture containing zero-width and bidirectional-control characters. The result is correctly labeled as supporting evidence—not a Claude watermark.</p></div>
+        </div>
+        <button id="demoButton" class="primary">RUN DEMO <span>→</span></button>
+      </div>
+
+      <div id="progress" class="progress hidden" aria-live="polite">
+        <div class="scanline"></div>
+        <div class="progress-title">SCANNING EVIDENCE LAYERS</div>
+        <ol>
+          <li data-step="fingerprint"><span>○</span> Input fingerprinted</li>
+          <li data-step="mime"><span>○</span> Content type inspected</li>
+          <li data-step="c2pa"><span>○</span> C2PA provenance checked</li>
+          <li data-step="signals"><span>○</span> Metadata and Unicode checked</li>
+          <li data-step="providers"><span>○</span> Provider adapters checked</li>
+          <li data-step="aggregate"><span>○</span> Evidence aggregated</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="results" class="results hidden" aria-live="polite">
+      <div class="result-top">
+        <div><span class="kicker">02 / ASSESSMENT</span><h2 id="headline">INCONCLUSIVE</h2><p id="summary"></p></div>
+        <div class="integrity-card"><span>INTEGRITY</span><strong id="integrity">UNKNOWN</strong></div>
+      </div>
+      <div class="report-meta"><span id="reportName"></span><code id="reportHash"></code><span id="reportTime"></span></div>
+      <div class="evidence-heading"><h3>Evidence ladder</h3><span>Strongest evidence first</span></div>
+      <div id="evidenceList" class="evidence-list"></div>
+      <div class="report-actions">
+        <a id="jsonDownload" class="secondary" href="#">DOWNLOAD JSON</a>
+        <a id="htmlDownload" class="secondary" href="#">DOWNLOAD HTML</a>
+        <a id="mdDownload" class="secondary" href="#">DOWNLOAD MARKDOWN</a>
+        <button id="copyCommand" class="secondary">COPY CLI COMMAND</button>
+      </div>
+      <div class="warning"><strong>Important</strong><span>No supported signal found does not prove human authorship.</span></div>
+    </section>
+
+    <section id="observatory" class="observatory">
+      <div class="section-title"><span class="kicker">03 / PROVIDERS</span><h2>What can actually be verified?</h2><p>Capability state is explicit. “Pending” never becomes a fake negative result.</p></div>
+      <div id="providerGrid" class="provider-grid"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+    </section>
+
+    <section id="about" class="model-section">
+      <div class="section-title"><span class="kicker">04 / EVIDENCE MODEL</span><h2>Four layers. Never one misleading percentage.</h2></div>
+      <div class="layers">
+        <article><div class="layer-no">01</div><h3>Cryptographic</h3><p>Signed C2PA provenance, asset binding and claim validation.</p><span>STRONGEST</span></article>
+        <article><div class="layer-no">02</div><h3>Keyed watermark</h3><p>Provider-authorized or matching known-key watermark detection.</p><span>ATTRIBUTION</span></article>
+        <article><div class="layer-no">03</div><h3>Metadata</h3><p>Container fields, generator hints and invisible Unicode signals.</p><span>SUPPORTING</span></article>
+        <article><div class="layer-no">04</div><h3>Heuristic</h3><p>Optional classifier estimates, isolated from verified evidence.</p><span>WEAKEST</span></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="brand"><img src="/logo.svg" alt=""><span>MARKPROBE</span></div><p>Inspect evidence. Don’t guess.</p><span>Apache-2.0 · v1.0.0</span></footer>
+  <template id="evidenceTemplate"><article class="evidence-card"><div class="evidence-row"><span class="evidence-class"></span><span class="evidence-status"></span></div><h4></h4><p class="evidence-copy"></p><div class="score-row hidden"><span>Score</span><strong class="score"></strong><span>Threshold</span><strong class="threshold"></strong></div><details><summary>Limitations and raw details</summary><ul class="limitations"></ul><pre class="raw"></pre></details></article></template>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

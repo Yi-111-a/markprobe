@@ -1,0 +1,57 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  portable-core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate deterministic fixtures
+        run: npm run fixtures
+      - name: Run core tests
+        run: npm test
+      - name: Build dependency-free runtime
+        run: node scripts/build-portable.mjs
+      - name: Smoke-test CLI
+        run: ./markprobe scan fixtures/media/ai-metadata.png --offline --json > /tmp/report.json
+      - name: Smoke-test portable server
+        run: |
+          npm start >/tmp/markprobe.log 2>&1 &
+          echo $! >/tmp/markprobe.pid
+          for i in {1..30}; do curl -fsS http://127.0.0.1:3210/api/health && break; sleep 1; done
+          curl -fsS http://127.0.0.1:3210/api/providers >/tmp/providers.json
+          kill "$(cat /tmp/markprobe.pid)"
+
+  python-service:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e "services/synthid[test]"
+      - run: pytest services/synthid/tests
+
+  full-stack-typecheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --no-frozen-lockfile
+      - run: pnpm --filter @markprobe/api build
+      - run: pnpm --filter @markprobe/web build

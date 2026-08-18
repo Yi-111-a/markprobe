@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" role="img" aria-label="MarkProbe — inspect the evidence">
+  <defs><linearGradient id="g" x1="8" y1="8" x2="164" y2="170" gradientUnits="userSpaceOnUse"><stop stop-color="#7cffb2"/><stop offset="1" stop-color="#6ea8fe"/></linearGradient></defs>
+  <rect x="7" y="7" width="176" height="176" rx="42" fill="#0b1018" stroke="#263344" stroke-width="4"/>
+  <circle cx="83" cy="81" r="43" fill="none" stroke="url(#g)" stroke-width="11"/>
+  <path d="M114 113 154 153" stroke="url(#g)" stroke-width="16" stroke-linecap="round"/>
+  <path d="M55 84h11l7-20 12 39 10-27h14" fill="none" stroke="#e8edf3" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="225" y="91" fill="#e8edf3" font-family="Arial,Helvetica,sans-serif" font-size="72" font-weight="800" letter-spacing="3">MARKPROBE</text>
+  <text x="230" y="138" fill="#92a0b3" font-family="monospace" font-size="24" letter-spacing="5">INSPECT THE EVIDENCE</text>
+</svg>

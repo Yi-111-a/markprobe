@@ -1,0 +1,30 @@
+name: MarkProbe provenance scan
+description: Scan repository assets for invalid provenance and supporting AI-origin signals.
+author: MarkProbe contributors
+branding:
+  icon: search
+  color: green
+inputs:
+  path:
+    description: File or directory to scan
+    required: false
+    default: public
+  recursive:
+    description: Scan files recursively when path is a directory
+    required: false
+    default: "true"
+  report:
+    description: SARIF report destination
+    required: false
+    default: markprobe.sarif
+  fail-on:
+    description: Comma-separated policies
+    required: false
+    default: invalid-provenance
+  offline:
+    description: Disable network detector calls
+    required: false
+    default: "true"
+runs:
+  using: node20
+  main: dist/index.js

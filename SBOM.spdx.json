@@ -1,0 +1,536 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "MarkProbe-1.0.0-SBOM",
+  "documentNamespace": "https://markprobe.local/spdx/markprobe-1.0.0",
+  "creationInfo": {
+    "created": "2026-08-17T20:38:20Z",
+    "creators": [
+      "Tool: MarkProbe generate_sbom.py"
+    ]
+  },
+  "documentDescribes": [
+    "SPDXRef-MarkProbe"
+  ],
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-MarkProbe",
+      "name": "MarkProbe",
+      "versionInfo": "1.0.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-0--contentauth-c2pa-node",
+      "name": "@contentauth/c2pa-node",
+      "versionInfo": "0.8.3",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40contentauth/c2pa-node@0.8.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-1--contentauth-c2pa-node",
+      "name": "@contentauth/c2pa-node",
+      "versionInfo": ">=0.8.3",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40contentauth/c2pa-node@0.8.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-2--fastify-cors",
+      "name": "@fastify/cors",
+      "versionInfo": "11.1.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40fastify/cors@11.1.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-3--fastify-multipart",
+      "name": "@fastify/multipart",
+      "versionInfo": "10.1.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40fastify/multipart@10.1.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-4--types-node",
+      "name": "@types/node",
+      "versionInfo": "22.15.30",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40types/node@22.15.30"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-5--types-node",
+      "name": "@types/node",
+      "versionInfo": "^24.0.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40types/node@24.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-6--types-react",
+      "name": "@types/react",
+      "versionInfo": "19.1.8",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40types/react@19.1.8"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-7--types-react-dom",
+      "name": "@types/react-dom",
+      "versionInfo": "19.1.6",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40types/react-dom@19.1.6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-8-accelerate",
+      "name": "accelerate",
+      "versionInfo": ">=1.7",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/accelerate"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-9-fastapi",
+      "name": "fastapi",
+      "versionInfo": ">=0.116,<1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/fastapi"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-10-fastify",
+      "name": "fastify",
+      "versionInfo": "5.12.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/fastify@5.12.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-11-next",
+      "name": "next",
+      "versionInfo": "16.3.1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/next@16.3.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-12-pydantic",
+      "name": "pydantic",
+      "versionInfo": ">=2.11,<3",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pydantic"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-13-react",
+      "name": "react",
+      "versionInfo": "19.2.8",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/react@19.2.8"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-14-react-dom",
+      "name": "react-dom",
+      "versionInfo": "19.2.8",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/react-dom@19.2.8"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-15-torch",
+      "name": "torch",
+      "versionInfo": ">=2.6",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/torch"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-16-transformers",
+      "name": "transformers",
+      "versionInfo": ">=4.57.1,<6",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/transformers"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-17-tsx",
+      "name": "tsx",
+      "versionInfo": "4.20.5",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/tsx@4.20.5"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-18-turbo",
+      "name": "turbo",
+      "versionInfo": "^2.5.6",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/turbo@2.5.6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-19-typescript",
+      "name": "typescript",
+      "versionInfo": "5.12.2",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/typescript@5.12.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-20-typescript",
+      "name": "typescript",
+      "versionInfo": "^5.9.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/typescript@5.9.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-21-uvicorn",
+      "name": "uvicorn",
+      "versionInfo": "[standard]>=0.35,<1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/uvicorn"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Dependency-22-zod",
+      "name": "zod",
+      "versionInfo": "4.4.3",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/zod@4.4.3"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-0--contentauth-c2pa-node"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-1--contentauth-c2pa-node"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-2--fastify-cors"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-3--fastify-multipart"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-4--types-node"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-5--types-node"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-6--types-react"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-7--types-react-dom"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-8-accelerate"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-9-fastapi"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-10-fastify"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-11-next"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-12-pydantic"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-13-react"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-14-react-dom"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-15-torch"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-16-transformers"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-17-tsx"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-18-turbo"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-19-typescript"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-20-typescript"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-21-uvicorn"
+    },
+    {
+      "spdxElementId": "SPDXRef-MarkProbe",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Dependency-22-zod"
+    }
+  ]
+}
